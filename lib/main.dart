@@ -21,19 +21,13 @@ class AplicacionIMC extends StatelessWidget {
 
       title: 'Calcular de Fuerza',
 
-      // Define la paleta y el fondo compartidos por las pantallas.
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF1565C0)),
         useMaterial3: true,
         scaffoldBackgroundColor: const Color(0xFFF1F6FC),
       ),
 
-      // Abre directamente la calculadora como primera pantalla.
       home: const PantallaFuerza(),
     );
   }
 }
-
-/// FIN DE LA CLASE AplicacionIMC
-
-// FIN DEL ARCHIVO main.dart

@@ -169,7 +169,7 @@ class _PantallaFuerzaState extends State<PantallaFuerza> {
     }
   }
 
-  /// Libera los recursos de los campos cuando Flutter destruye esta pantalla.
+
   @override
   void dispose() {
     _masaController.dispose();
@@ -177,7 +177,7 @@ class _PantallaFuerzaState extends State<PantallaFuerza> {
     super.dispose();
   }
 
-  /// Construye todos los componentes visibles de la pantalla.
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
